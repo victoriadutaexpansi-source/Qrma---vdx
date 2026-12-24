@@ -1,0 +1,16 @@
+{
+  "name": "qrma-999-quantum-analyzer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "QRMA 999 Quantum Analyzer Android app",
+  "scripts": {
+    "build": "echo Web app ready for Capacitor"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.1",
+    "@capacitor/core": "^6.2.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.1"
+  }
+}
