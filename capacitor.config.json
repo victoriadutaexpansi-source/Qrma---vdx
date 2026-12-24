@@ -1,7 +1,7 @@
 {
   "appId": "com.victoria.qrma999",
   "appName": "QRMA 999 Quantum Analyzer",
-  "webDir": ".",
+  "webDir": "www",
   "server": {
     "androidScheme": "https"
   }
