@@ -22,6 +22,11 @@ jobs:
           java-version: 17
       - name: Install dependencies
         run: npm install
+      - name: Prepare web assets
+        run: |
+          mkdir -p www
+          cp index.html www/
+          cp ikon-victoria-512.png www/ || true
       - name: Create Android project
         run: npx cap add android
       - name: Sync web app
